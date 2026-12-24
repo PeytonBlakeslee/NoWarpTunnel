@@ -1,11 +1,15 @@
 ![No Warp Tunnel](assets/banner.svg)
 
+[![Latest release](https://img.shields.io/github/v/release/PeytonBlakeslee/NoWarpTunnel?label=release)](https://github.com/PeytonBlakeslee/NoWarpTunnel/releases/latest) ![Games: Borderlands 2 and The Pre-Sequel](https://img.shields.io/badge/games-BL2%20%7C%20TPS-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Skips the warp tunnel when you fast travel or respawn in Borderlands 2 and Borderlands: The Pre-Sequel.
+
+**[Download](https://github.com/PeytonBlakeslee/NoWarpTunnel/releases/latest)** · [Installation](#installation) · [User guide](mod/NoWarpTunnel/README.md) · [Report a problem](https://github.com/PeytonBlakeslee/NoWarpTunnel/issues)
 
 ## Features
 
 - Puts you straight at your destination when you fast travel or respawn.
-- Nothing to configure. Turn it on or off at any time, no restart needed.
+- Turn it on or off at any time, no restart needed.
 - Does not change destinations or save files.
 
 ## Installation
@@ -19,9 +23,9 @@ You need the [Willow2 Mod Manager](https://bl-sdk.github.io/willow2-mod-db/) for
 
 GitHub's own "Source code" downloads can't be installed.
 
-## Settings and help
+## Help
 
-The [user guide](mod/NoWarpTunnel/README.md) explains every setting and what to do when something goes wrong.
+There is nothing to configure. The [user guide](mod/NoWarpTunnel/README.md) explains how the mod works and what to do when something goes wrong.
 
 ## Compatibility
 
