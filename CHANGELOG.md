@@ -6,6 +6,9 @@ Changes since 1.0.0.
 
 A rewrite as one small file, for Borderlands 2 and The Pre-Sequel. Your settings are kept.
 
+### Install
+- Available as a single `NoWarpTunnel.sdkmod` file, or as a ZIP with the mod's folder. Use only one. **Delete the old `sdk_mods/NoWarpTunnel` folder first**, or the game may keep loading the old version.
+
 ### Fixed
 - The tunnel came back after three teleports or respawns, until the next loading screen.
 - Turning the mod off could leave parts of it running, and now takes effect immediately.

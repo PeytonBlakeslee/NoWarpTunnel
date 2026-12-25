@@ -17,11 +17,13 @@ Skips the warp tunnel when you fast travel or respawn in Borderlands 2 and Borde
 You need the [Willow2 Mod Manager](https://bl-sdk.github.io/willow2-mod-db/) for your game.
 
 1. Close the game.
-2. Delete the `sdk_mods/NoWarpTunnel` folder if you have an older version. Your settings are stored separately and are kept.
-3. Download the ZIP from the [Releases page](https://github.com/PeytonBlakeslee/NoWarpTunnel/releases) and extract it into the game's `sdk_mods` folder, so that `sdk_mods/NoWarpTunnel/__init__.py` exists.
+2. If you have an older version, delete the `NoWarpTunnel` folder and `NoWarpTunnel.sdkmod` from `sdk_mods`, whichever you have. Your settings are stored separately and are kept.
+3. Download **one** of these from the [Releases page](https://github.com/PeytonBlakeslee/NoWarpTunnel/releases). Both contain the same mod:
+   - **`NoWarpTunnel.sdkmod`** (recommended): put the file in the game's `sdk_mods` folder. Do not unzip it.
+   - **ZIP**, the folder version: extract it into `sdk_mods`, so that `sdk_mods/NoWarpTunnel/__init__.py` exists.
 4. Start the game and open the Mods menu. Enable No Warp Tunnel if it isn't already.
 
-GitHub's own "Source code" downloads can't be installed.
+Do not install both: the game would only load the folder. Versions before 2.6.0 only come as a ZIP. GitHub's own "Source code" downloads can't be installed.
 
 ## Help
 
