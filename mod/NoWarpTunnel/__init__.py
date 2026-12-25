@@ -7,6 +7,8 @@ destination. This mod simply gives that "no spot" answer.
 """
 
 import json
+import tempfile
+from pathlib import Path
 from typing import Any
 
 from mods_base import SETTINGS_DIR, build_mod, hook
@@ -41,12 +43,17 @@ def skip_holding_area(
 
 def migrate_legacy_settings() -> None:
     """Carries over settings from when the mod folder was called `4NoWarpTunnel`."""
+    if SETTINGS_FILE.exists() or not LEGACY_SETTINGS_FILE.is_file():
+        return
     try:
         raw = LEGACY_SETTINGS_FILE.read_bytes()
         if not isinstance(json.loads(raw), dict):
             raise ValueError("not a settings file")
-        with SETTINGS_FILE.open("xb") as file:  # Never overwrites existing settings
-            file.write(raw)
+        # Renaming publishes only a complete file and, on Windows, never replaces an existing one
+        with tempfile.TemporaryDirectory(dir=SETTINGS_DIR) as folder:
+            staged = Path(folder) / SETTINGS_FILE.name
+            staged.write_bytes(raw)
+            staged.rename(SETTINGS_FILE)
     except (FileNotFoundError, FileExistsError):
         pass
     except (OSError, ValueError) as ex:

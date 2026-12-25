@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.6.1
+
+An interrupted import of older settings no longer leaves a partial settings file.
+
 ## 2.6.0
 
 Changes since 1.0.0.

@@ -1,6 +1,6 @@
 [project]
 name = "no_warp_tunnel"
-version = "2.6.0"
+version = "2.6.1"
 authors = [{ name = "Peyton Blakeslee" }]
 description = "Skips the warp tunnel when you fast travel or respawn, putting you straight at your destination. Turn it on or off at any time, no restart needed. In co-op it only works for the host, and never changes what other players see."
 

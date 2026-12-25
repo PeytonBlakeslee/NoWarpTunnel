@@ -1,4 +1,4 @@
-# No Warp Tunnel 2.6.0
+# No Warp Tunnel 2.6.1
 
 Skips the warp tunnel when you fast travel or respawn in Borderlands 2 and Borderlands: The Pre-Sequel.
 
